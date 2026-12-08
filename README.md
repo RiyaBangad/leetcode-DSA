@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Matrix
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0136-single-number) |
+| [0389-find-the-difference](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0389-find-the-difference) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0389-find-the-difference) |
 ## Stack
 |  |
 | ------- |
@@ -114,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0389-find-the-difference) |
 ## Counting
 |  |
 | ------- |
