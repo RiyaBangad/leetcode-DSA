@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0242-valid-anagram](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Matrix
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0383-ransom-note) |
 ## Stack
 |  |
 | ------- |
@@ -110,4 +112,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0242-valid-anagram) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
