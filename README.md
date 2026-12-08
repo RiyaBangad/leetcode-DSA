@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0073-set-matrix-zeroes) |
+| [0242-valid-anagram](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0496-next-greater-element-i](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Matrix
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0020-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0242-valid-anagram) |
 ## Stack
 |  |
 | ------- |
@@ -104,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/RiyaBangad/leetcode-DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
