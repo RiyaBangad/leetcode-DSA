@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0268-missing-number) |
 ## Array
 |  |
 | ------- |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0496-next-greater-element-i) |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0242-valid-anagram](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0389-find-the-difference) |
@@ -56,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0389-find-the-difference) |
 ## Prefix Sum
 |  |
@@ -71,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0162-find-peak-element) |
+| [0268-missing-number](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0875-koko-eating-bananas) |
@@ -117,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/RiyaBangad/leetcode-DSA/tree/master/0389-find-the-difference) |
 ## Counting
 |  |
